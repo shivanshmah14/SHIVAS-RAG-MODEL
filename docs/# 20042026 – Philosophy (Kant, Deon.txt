@@ -1,0 +1,261 @@
+# **20/04/2026 – Philosophy (Kant, Deontology & Exam Guidance)**
+
+---
+
+## **1. Exam & Revision Scope**
+
+* **Content for test/exam:**
+
+  * Only **Module 2 (Ethics)**
+  * Links to **epistemology** are **not required**, but:
+
+    * Strong answers **include links/hyperlinks** across topics.
+* Higher-level answers (grades 6–7+) require:
+
+  * Moving beyond **doxographic writing** (just “who said what”)
+  * Showing **critical reflection + connections**
+
+---
+
+## **2. Exam Expectations**
+
+* Final exam:
+
+  * ~**3 hours (approx.)**
+  * Likely **1 essay** (to be confirmed, possibly 2 in past papers)
+* You will:
+
+  * Be expected to **write more**
+  * Handle **longer, more complex questions**
+
+### ❗ Important Rule:
+
+* Do **NOT** ask: “How many words?”
+* Instead:
+
+  * Write **as much as needed for a full, clear, relevant answer**
+  * Quality > quantity
+
+---
+
+## **3. Upcoming A-Test (Next Week)**
+
+### Format:
+
+* Given:
+
+  * A short **ethical dilemma (story)**
+  * A list of **Kantian technical terms**
+* Task:
+
+  * Apply **Kantian ethics** to the situation
+  * Use **as many technical terms as possible**
+  * Show:
+
+    * Understanding
+    * Application
+    * Connections between concepts
+
+---
+
+## **4. Core Theory: Deontology & Kantian Ethics**
+
+### **Deontology vs Kantianism**
+
+* **Deontology** = ethics based on **duty**
+* **Kantianism** = one specific form of deontology (by Immanuel Kant)
+* Key idea:
+
+  * All Kantian ethics is deontological
+  * Not all deontology is Kantian
+
+---
+
+## **5. Foundations of Kant’s Ethics**
+
+### **(a) Freedom (Autonomy)**
+
+* Moral actions must be:
+
+  * **Freely chosen**
+  * Not based on:
+
+    * Authority
+    * Social pressure
+    * Religion
+* You act because **you rationally choose it**
+
+---
+
+### **(b) Reason**
+
+* True moral action is:
+
+  * **Rational**
+  * **Consistent**
+  * **Independent of emotions**
+* Freedom + reason = **basis of morality**
+
+---
+
+## **6. Imperatives**
+
+### **Hypothetical Imperative**
+
+* Form: *“If you want X, do Y”*
+* Example:
+
+  * If you want good grades → study
+* **Conditional** → not moral law
+
+---
+
+### **Categorical Imperative (CI)**
+
+* Applies:
+
+  * To **everyone**
+  * At **all times**
+  * **No conditions**
+
+---
+
+## **7. Two Key Formulations of CI**
+
+### **1. Universal Law (Universalisability)**
+
+* Act only if your rule can apply to **everyone**
+* If not → immoral
+
+---
+
+### **2. Kingdom of Ends**
+
+* Treat people:
+
+  * As **ends in themselves**
+  * Never as **mere means**
+* Every human has **intrinsic value**
+
+---
+
+## **8. Meta-Rule vs Moral Rule**
+
+* **Categorical Imperative = Meta-rule**
+
+  * A **test for moral rules**
+* **Maxim = Moral rule**
+
+  * Example:
+
+    * “Do not lie” ✅ (passes CI)
+    * “Do not lie except Tuesdays” ❌ (fails CI)
+
+---
+
+## **9. Kant’s “No-No’s” (Things to IGNORE in Ethics)**
+
+Kant rejects:
+
+1. **Emotion**
+
+   * Feelings ≠ morality
+
+2. **Consequences / Pleasure (Anti-utilitarian)**
+
+   * Outcomes don’t matter
+
+3. **Consequences principle:**
+
+   * *“Let justice be done even if the world falls”*
+   * Only morality matters, not results
+
+---
+
+## **10. Good Will (Key Concept)**
+
+* Only morally good action:
+
+  * Done **purely from duty**
+
+### Example:
+
+* Saving a drowning person:
+
+  * If done because you **love them**:
+
+    * Action = right
+    * Motivation = NOT moral ❌
+  * If done from **duty**:
+
+    * Fully moral ✅
+
+👉 This is a **major criticism**:
+
+* Kant’s theory is **counterintuitive**
+
+---
+
+## **11. Applying Kant to Scenarios**
+
+### Bad Maxim:
+
+* “Help people you love”
+
+  * ❌ Not universal
+  * ❌ Treats others unequally
+
+### Good Maxim:
+
+* “Help all people in danger”
+
+  * ✅ Universal
+  * ✅ Respects all humans equally
+
+---
+
+## **12. How to Answer in the Test**
+
+You must:
+
+* Define key terms (CI, autonomy, etc.)
+* Apply them to the scenario
+* Show:
+
+  * Why actions pass/fail CI
+  * Whether motivation shows **good will**
+* Optional (high-level):
+
+  * Add **criticism (e.g. counterintuitive nature)**
+
+---
+
+## **13. Key Skills for High Marks**
+
+* Link concepts together
+* Use technical vocabulary accurately
+* Apply theory → not just explain it
+* Add evaluation (criticism)
+
+---
+
+## **14. Final Notes**
+
+* No devices allowed in test
+* Follow strict exam conditions
+* Focus on:
+
+  * **Clarity**
+  * **Relevance**
+  * **Depth of analysis**
+
+---
+
+## **15. Next Topic**
+
+* Moving to:
+
+  * **Aristotle & Virtue Ethics**
+  * Final stage of research program
+
+---
